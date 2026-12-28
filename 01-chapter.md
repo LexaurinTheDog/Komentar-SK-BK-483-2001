@@ -86,6 +86,13 @@ Odseky 6 stanovuje povinnú zaknihovanú podobu akcií banky na meno, čo je ná
 
 Osobitnú pozornosť zasluhujú odseky 16 a 17, ktoré zavádzajú kategóriu investičnej banky — banky s bankovým povolením obmedzeným výlučne na investičné služby a činnosti (typicky veľké investičné banky, ktoré po reforme európskej regulácie kapitálových požiadaviek spadajú pod definíciu úverovej inštitúcie, hoci klasické vkladové a úverové bankovníctvo nevykonávajú). Na takúto banku sa vzťahujú ustanovenia zákona iba v rozsahu činností uvedených v jej povolení, čo je legislatívna technika proporcionality regulácie voči skutočnému rizikovému profilu subjektu. Odseky 18 až 20 upravujú zjednodušený oznamovací režim pri rozširovaní bankového povolenia o činnosti súvisiace s kryptoaktívami (bez nutnosti plnohodnotného konania o rozšírení povolenia, hoci materiálne podmienky podľa osobitných predpisov musia byť aj naďalej splnené) a súčasne vylučujú možnosť, aby tieto činnosti vykonávala zahraničná banka na základe bankového povolenia podľa § 8.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/164/2022](https://obcan.justice.sk/content/public/item/adb74fed-20bb-4e05-b7fe-0446408d1864) — 13. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-164-2022.md)
+  > „Pobočka zahraničnej banky však nie je odštepným závodom, ale iným organizačným útvarom (organizačnou zložkou) podľa zákona o bankách (§ 2 ods. 8 zákona č. 483/2001 Z. z. o bankách v znení neskorších predpisov) a podľa európskych právnych aktov“
+  >
+  > „Aj keď táto organizačná zložka nemá samostatnú právnu subjektivitu a je „právne závislou“ časťou zahraničnej banky (čl. 4 ods. 1 bod 17 nariadenia (EÚ) č. 575/2013), poskytovanie služieb pobočkami zahraničných bánk má v zákone o bankách a v citovaných európskych právnych aktoch osobitnú úpravu, ktorá robí z pobočky zahraničnej banky útvar odlišný od bežnej organizačnej zložky (iného) podniku.“
+
 ### § 3
 
 > (1) Bez bankového povolenia nemôže nikto prijímať vklady. Bez bankového povolenia nemôže nikto poskytovať z vkladov úroky alebo iné odplaty, ktoré sú daňovým výdavkom podľa osobitného predpisu.10)
@@ -251,3 +258,8 @@ Siedmy okruh (písm. al) až aq)) sa týka riadenia a správy bánk, najmä vo v
 Ôsmy, najnovší okruh (písm. ar) až at)) reflektuje aktuálne trendy regulácie — kryptoaktívum (s výslovným vylúčením digitálnej meny centrálnej banky, teda budúceho digitálneho eura, z tejto kategórie), klimatická neutralita naviazaná na cieľ Európskej únie dosiahnuť klimatickú neutralitu do roku 2050 (relevantné pre reguláciu klimatických a environmentálnych rizík v riadení bánk) a napokon interný prístup zastrešujúci rôzne metódy interného hodnotenia rizika, ktoré banky môžu so súhlasom orgánu dohľadu používať namiesto štandardizovaného prístupu pri výpočte kapitálových požiadaviek (prístup interných ratingov, prístup a metóda interného modelu, alternatívny prístup interného modelu a prístup interného hodnotenia) — tieto pokročilé metódy umožňujú bankám presnejšie, ale zložitejšie modelovanie kreditného, trhového a operačného rizika pri stanovení minimálnych kapitálových požiadaviek podľa nariadenia CRR.
 
 Praktický význam § 5 spočíva v tom, že bez správneho pochopenia týchto legálnych definícií nie je možné korektne vykladať prakticky žiadne ďalšie ustanovenie zákona — ide o interpretačný kľúč, ktorý zaisťuje jednotnosť a predvídateľnosť aplikácie bankového práva tak v konaniach pred Národnou bankou Slovenska, ako aj v súkromnoprávnych vzťahoch medzi bankou a jej klientmi.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/129/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-129-2020.md)
+  > „Podľa cit. § 709 Obchodného zákonníka, ale aj § 5 písm. a) zákona č. 483/2001 Z.z. je veriteľom pohľadávky z bežného účtu zásadne majiteľ účtu. Nie je teda podstatné, čie boli peňažné prostriedky, ktoré boli na účet vložené, alebo v prospech koho majú byť tieto peňažné prostriedky následne použité. V záväzkovom vzťahu medzi majiteľom účtu a bankou je veriteľom zásadne majiteľ účtu, ktorý je ako veriteľ oprávnený žiadať banku o výplatu prostriedkov z účtu.“

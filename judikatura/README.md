@@ -1,0 +1,16 @@
+# Judikatúra citovaná v komentári (BK-483-2001)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 6 rozhodnutí, 6 citácií pri 5 z 241 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [1Cdo/164/2022](NS-SR-1Cdo-164-2022.md) | 13. 12. 2023 | uznesenie | § 2 | [NS-SR-1Cdo-164-2022.md](NS-SR-1Cdo-164-2022.md) |
+| NS SR | [4Cdo/159/2024](NS-SR-4Cdo-159-2024.md) | 29. 10. 2025 | uznesenie | § 92 | [NS-SR-4Cdo-159-2024.md](NS-SR-4Cdo-159-2024.md) |
+| NS SR | [5Cdo/192/2024](NS-SR-5Cdo-192-2024.md) | 27. 11. 2025 | rozsudok | § 92 | [NS-SR-5Cdo-192-2024.md](NS-SR-5Cdo-192-2024.md) |
+| NS SR | [6Cdo/236/2017](NS-SR-6Cdo-236-2017.md) | 30. 9. 2019 | rozsudok | § 27 | [NS-SR-6Cdo-236-2017.md](NS-SR-6Cdo-236-2017.md) |
+| NSS SR | [31D/13/2022](NSS-SR-31D-13-2022.md) | 23. 1. 2023 | rozhodnutie | § 91 | [NSS-SR-31D-13-2022.md](NSS-SR-31D-13-2022.md) |
+| NSS SR | [7Sžsk/129/2020](NSS-SR-7Sžsk-129-2020.md) | 23. 2. 2022 | rozsudok | § 5 | [NSS-SR-7Sžsk-129-2020.md](NSS-SR-7Sžsk-129-2020.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (236):** § 1, § 3, § 4, § 6, § 6a, § 6b, § 7, § 7a, § 7b, § 8, § 8m, § 9, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 20, § 20a, § 20aa, § 20ab, § 20ac, § 20ad, § 20b, § 20c, § 21, § 22, § 23, § 23a, § 23b, § 23d, § 23e, § 24, § 25, § 25a, § 26, § 27a, § 27b, § 27c, § 27d, § 27e, § 27f, § 27g, § 28, § 28a, § 28b, § 28c, § 28d, § 28e, § 28f, § 28g, § 28h, § 28i, § 28j, § 29, § 29a, § 29b, § 29c, § 30, § 31, § 31a, § 32, § 33, § 33a, § 33b, § 33c, § 33d, § 33e, § 33f, § 33g, § 33h, § 33i, § 33j, § 33k, § 33ka, § 33l, § 33m, § 33n, § 33o, § 33p, § 33q, § 33r, § 33s, § 33t, § 33u, § 33v, § 33w, § 33x, § 33y, § 33z, § 34, § 35, § 36, § 36b, § 37, § 38, § 38a, § 39, § 40, § 41, § 42, § 43, § 44, § 45, § 46, § 47, § 48, § 49, § 49a, § 49b, § 49c, § 49d, § 49e, § 49f, § 49g, § 49h, § 49i, § 49j, § 49k, § 49l, § 49m, § 49n, § 49o, § 49p, § 49q, § 50, § 50a, § 50b, § 51, § 51a, § 52, § 52a, § 53, § 54, § 55, § 56, § 57, § 58, § 59, § 60, § 61, § 62, § 62a, § 63, § 64, § 65, § 65a, § 66, § 67, § 68, § 69, § 70, § 71, § 72, § 73, § 74, § 75, § 76, § 77, § 78, § 79, § 80, § 81, § 82, § 88a, § 88b, § 88c, § 88d, § 89, § 90, § 92a, § 92b, § 92c, § 93, § 93a, § 93b, § 93c, § 93d, § 94, § 114a, § 114b, § 115, § 116, § 117, § 118, § 119, § 120, § 121, § 122, § 122a, § 122b, § 122c, § 122d, § 122e, § 122f, § 122g, § 122h, § 122i, § 122j, § 122k, § 122l, § 122m, § 122n, § 122o, § 122p, § 122q, § 122r, § 122s, § 122t, § 122u, § 122v, § 122w, § 122x, § 122y, § 122ya, § 122yb, § 122yc, § 122yd, § 122ye, § 122yf, § 122yg, § 122yh, § 122yi, § 122yj, § 122yk, § 122yl, § 122z, § 123, § 123a, § 123b, § 123c
